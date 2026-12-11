@@ -80,7 +80,7 @@ Pour créer un rapport A4T pour [!UICONTROL Ciblage automatique], commencez par 
 >
 >Pour configurer votre panneau [!UICONTROL Analytics for Target] pour les [!UICONTROL activités de ciblage automatique], choisissez n’importe quelle expérience de contrôle, choisissez [!UICONTROL Visites] comme mesure de normalisation et choisissez la même mesure d’objectif qui a été choisie pour l’optimisation lors de la création de l’activité [!DNL Target].
 
-## Utiliser le contrôle [!UICONTROL  ouDimension ] ciblée pour comparer le modèle ML d’ensemble [!DNL Target] à votre contrôle
+## Utiliser le contrôle [!UICONTROL &#x200B; ouDimension &#x200B;] ciblée pour comparer le modèle ML d’ensemble [!DNL Target] à votre contrôle
 
 Le panneau A4T par défaut est conçu pour les activités classiques (manuelles) de [!UICONTROL test A/B] ou d’[!UICONTROL affectation automatique] où l’objectif est de comparer les performances des expériences individuelles à l’expérience de contrôle. Toutefois, dans les activités de [!UICONTROL ciblage automatique], la comparaison de premier ordre doit se faire entre la *stratégie* de contrôle et la *stratégie* ciblée. En d’autres termes, la détermination de l’effet élévateur de la performance globale du modèle de ML d’ensemble de [!UICONTROL ciblage automatique] sur la stratégie de contrôle.
 
