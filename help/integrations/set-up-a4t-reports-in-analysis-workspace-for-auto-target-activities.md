@@ -1,7 +1,7 @@
 ---
 title: Comment configurer des rapports A4T dans [!DNL Analysis Workspace] pour les activités [!DNL Auto-Target]
 description: Comment configurer les rapports A4T dans [!DNL Analysis Workspace] pour obtenir les résultats attendus lors de l’exécution d’activités de [!UICONTROL ciblage automatique] ?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=fr#premium newtab=true" tooltip="Voir ce qui est inclus dans Target Premium."
 role: User
 level: Intermediate
 topic: Personalization, Integrations
@@ -61,7 +61,7 @@ Bien que des fonctionnalités d’analyse riches soient disponibles dans [!DNL A
 Ce tutoriel décrit les modifications recommandées pour l’analyse des activités de [!UICONTROL ciblage automatique] dans [!DNL Analysis Workspace], qui sont basées sur les concepts clés suivants :
 
 * La dimension **[!UICONTROL Contrôle par rapport à ciblé]** peut être utilisée pour faire la distinction entre les expériences [!UICONTROL Contrôle] et celles servies par l’algorithme de ML d’ensemble de [!UICONTROL ciblage automatique].
-* Les visites doivent être utilisées comme mesure de normalisation lors de l’affichage des répartitions de performances au niveau de l’expérience. En outre, la méthodologie de comptage par défaut d’[Adobe Analytics peut inclure des visites où l’utilisateur ne voit pas réellement le contenu de l’activité](https://experienceleague.adobe.com/docs/target/using/integrate/a4t/a4t-faq/a4t-faq-viewing-reports.html#metrics){target=_blank}, mais ce comportement par défaut peut être modifié en utilisant un segment de portée appropriée (détails ci-dessous).
+* Les visites doivent être utilisées comme mesure de normalisation lors de l’affichage des répartitions de performances au niveau de l’expérience. En outre, la méthodologie de comptage par défaut d’[Adobe Analytics peut inclure des visites où l’utilisateur ne voit pas réellement le contenu de l’activité](https://experienceleague.adobe.com/docs/target/using/integrate/a4t/a4t-faq/a4t-faq-viewing-reports.html?lang=fr#metrics){target=_blank}, mais ce comportement par défaut peut être modifié en utilisant un segment de portée appropriée (détails ci-dessous).
 * L’attribution étendue de la recherche en amont des visites, également appelée « intervalle de recherche en amont des visites » sur le modèle d’attribution prescrit, est utilisée par les modèles ML [!DNL Adobe Target] pendant leurs phases d’entraînement. Le même modèle d’attribution (autre que celui par défaut) doit être utilisé lors de la répartition de la mesure d’objectif.
 
 ## Créez le panneau A4T pour le ciblage automatique [!UICONTROL 1 dans [!DNL Analysis Workspace]]
@@ -180,7 +180,7 @@ Ainsi, la différence entre l’attribution utilisée par les modèles [!DNL Tar
 >
 >Si les modèles ML effectuent une optimisation pour une mesure qui est attribuée différemment de celle des mesures que vous consultez dans un rapport, les modèles peuvent ne pas fonctionner comme prévu. Pour éviter cela, assurez-vous que les mesures d’objectif de votre rapport utilisent la même définition de mesure et la même attribution que celles utilisées par les modèles ML [!DNL Target].
 
-La définition exacte de la mesure et les paramètres d’attribution dépendent du [critère d’optimisation](https://experienceleague.adobe.com/docs/target/using/integrate/a4t/a4t-at-aa.html#supported){target=_blank} que vous avez spécifié lors de la création de l’activité.
+La définition exacte de la mesure et les paramètres d’attribution dépendent du [critère d’optimisation](https://experienceleague.adobe.com/docs/target/using/integrate/a4t/a4t-at-aa.html?lang=fr#supported){target=_blank} que vous avez spécifié lors de la création de l’activité.
 
 ### Conversions définies par Target ou [!DNL Analytics] mesures avec *Maximiser la valeur de mesure par visite*
 
@@ -258,7 +258,7 @@ Pour ce faire, créez une [!UICONTROL mesure calculée] en procédant comme suit
 
 >[!TIP]
 >
-> Vous pouvez également créer cette mesure à l’aide de la fonctionnalité de [mesure calculée rapide](https://experienceleague.adobe.com/docs/analytics-learn/tutorials/components/calculated-metrics/quick-calculated-metrics-in-analysis-workspace.html).
+> Vous pouvez également créer cette mesure à l’aide de la fonctionnalité de [mesure calculée rapide](https://experienceleague.adobe.com/docs/analytics-learn/tutorials/components/calculated-metrics/quick-calculated-metrics-in-analysis-workspace.html?lang=fr).
 
 La définition complète de la mesure calculée s’affiche ici.
 
